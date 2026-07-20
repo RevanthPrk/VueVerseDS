@@ -132,7 +132,7 @@ function onClick(event: MouseEvent) {
 
 .vv-btn--danger {
   --vv-btn-bg: #e72012;
-  --vv-btn-bg-hover: #b42318;
+  --vv-btn-bg-hover: #e02f23;
   --vv-btn-color: #ffffff;
   --vv-btn-border: transparent;
 }
